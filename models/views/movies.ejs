@@ -1,0 +1,13 @@
+<h2>Movies</h2>
+<form method="post" action="/movies/add">
+<input name="title" placeholder="Title">
+<input name="genre" placeholder="Genre">
+<input name="duration" placeholder="Duration">
+<button>Add Movie</button>
+</form>
+<ul>
+<% movies.forEach(m => { %>
+<li><%= m.title %> 
+<a href="/movies/delete/<%= m._id %>">Delete</a></li>
+<% }) %>
+</ul>

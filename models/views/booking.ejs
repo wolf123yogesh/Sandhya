@@ -1,0 +1,5 @@
+<h2>Your Bookings</h2>
+<ul><% bookings.forEach(b => { %>
+<li><%= b.show.movie.title %> - <%= b.show.time %> - Seats: <%= b.seats %></li>
+<% }) %>
+</ul>

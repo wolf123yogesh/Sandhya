@@ -1,0 +1,18 @@
+<h2>Shows</h2>
+<form method="post" action="/shows/add">
+<select name="movie">
+<% movies.forEach(m => { %>
+<option value="<%= m._id %>"><%= m.title %></option>
+<% }) %>
+</select>
+<input name="time" placeholder="Time">
+<input name="totalSeats" placeholder="Seats">
+<button>Add Show</button>
+</form>
+<ul>
+<% shows.forEach(s => { %>
+<li><%= s.movie.title %> - <%= s.time %> 
+(Seats: <%= s.availableSeats %>)
+<a href="/booking/book/<%= s._id %>">Book</a></li>
+<% }) %>
+</ul>
